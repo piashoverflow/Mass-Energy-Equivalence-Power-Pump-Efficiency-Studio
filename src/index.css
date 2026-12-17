@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f0f9ff;
+    color: #020617;
+  }
+
+  .font-mono-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom Progressive Deep-Green Range Slider */
+input[type='range'].studio-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+  transition: box-shadow 150ms ease;
+}
+
+input[type='range'].studio-slider:focus-visible {
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.28);
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #059669;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(2, 6, 23, 0.25), 0 0 0 1px rgba(5, 150, 105, 0.45);
+  cursor: pointer;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb:hover {
+  background: #047857;
+  transform: scale(1.1);
+}
+
+input[type='range'].studio-slider::-webkit-slider-thumb:active {
+  background: #065f46;
+  transform: scale(1.04);
+}
+
+input[type='range'].studio-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: #059669;
+  border: 3px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(2, 6, 23, 0.25), 0 0 0 1px rgba(5, 150, 105, 0.45);
+  cursor: pointer;
+  transition: transform 140ms cubic-bezier(0.16, 1, 0.3, 1), background-color 140ms ease;
+}
+
+input[type='range'].studio-slider::-moz-range-thumb:hover {
+  background: #047857;
+  transform: scale(1.1);
+}
+
+/* Thin subtle scrollbars for side panels */
+.studio-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: #bae6fd;
+  border-radius: 9999px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: #7dd3fc;
+}

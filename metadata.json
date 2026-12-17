@@ -1,0 +1,6 @@
+{
+  "name": "Mass-Energy Equivalence, Power & Pump Efficiency Studio",
+  "description": "Interactive bilingual physics visualization studio covering Einstein's mass-energy equivalence (E = mc²), mechanical power comparison (P = W/t = Fv), and water pump efficiency (η) hydraulics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
